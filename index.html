@@ -29,7 +29,7 @@
           <strong id="connectionState">未設定</strong>
         </div>
         <div class="status-item">
-          <span>処理中</span>
+          <span>待機中</span>
           <strong id="pendingCount">0</strong>
         </div>
         <div class="status-item">
@@ -69,13 +69,18 @@
 
       <section class="view" id="view-history" aria-label="履歴">
         <div class="section-head">
-          <h2>履歴</h2>
+          <h2>履歴と回答</h2>
           <button class="text-button" id="historyRefreshButton" type="button">
             <i data-lucide="rotate-cw"></i>
             更新
           </button>
         </div>
-        <div class="history-list" id="historyList"></div>
+        <div class="history-layout">
+          <div class="history-list" id="historyList"></div>
+          <article class="issue-detail is-empty" id="issueDetail" aria-live="polite">
+            <div class="empty-state">依頼を選ぶと、回答がここに表示されます。</div>
+          </article>
+        </div>
       </section>
 
       <section class="view" id="view-settings" aria-label="設定">

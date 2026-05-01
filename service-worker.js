@@ -1,4 +1,4 @@
-const cacheName = "codex-mobile-v1";
+const cacheName = "codex-mobile-v2";
 const assets = [
   "./",
   "./index.html",
